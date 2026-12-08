@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'title' => 'Messaggi',
+    'none_conversations' => 'Nessuna conversazione',
+    'bubbles' => 'Bolle messaggi',
+    'none_yet' => 'Nessun messaggio ancora',
+    'reply_to' => 'Rispondi a...',
+    'shared_videos' => 'Video condivisi',
+    'no_media' => 'Ancora nessun media condiviso.',
+    'no_reels' => 'Nessun reel da condividere.',
+    'none' => 'Nessun messaggio',
+    'edit_msg' => 'Modifica messaggio',
+    'write_ph' => 'Scrivi un messaggio...',
+    'write_intro_ph' => 'Scrivi un messaggio per presentarti...',
+    'clear_me' => 'Cancella chat per me',
+    'clear_all' => 'Cancella chat per tutti',
+    'save_theme' => 'Salva tema',
+    'request_note' => 'Questo utente ti ha inviato una richiesta messaggio.',
+    'disabled_note' => ':name ha disattivato i messaggi da chi non segue.',
+    'sticker_ph' => 'Cerca sticker...',
+    'gif_ph' => 'Cerca GIF...',
+    'animated_stickers' => 'Sticker animati',
+    'reply_title' => 'Rispondi',
+    'delete_title' => 'Elimina',
+];

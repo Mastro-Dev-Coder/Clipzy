@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'title' => 'Messages',
+    'none_conversations' => 'No conversations',
+    'bubbles' => 'Message bubbles',
+    'none_yet' => 'No messages yet',
+    'reply_to' => 'Reply to...',
+    'shared_videos' => 'Shared videos',
+    'no_media' => 'No shared media yet.',
+    'no_reels' => 'No reels to share.',
+    'none' => 'No messages',
+    'edit_msg' => 'Edit message',
+    'write_ph' => 'Write a message...',
+    'write_intro_ph' => 'Write a message to introduce yourself...',
+    'clear_me' => 'Clear chat for me',
+    'clear_all' => 'Clear chat for everyone',
+    'save_theme' => 'Save theme',
+    'request_note' => 'This user sent you a message request.',
+    'disabled_note' => ':name disabled messages from people they don\'t follow.',
+    'sticker_ph' => 'Search stickers...',
+    'gif_ph' => 'Search GIFs...',
+    'animated_stickers' => 'Animated stickers',
+    'reply_title' => 'Reply',
+    'delete_title' => 'Delete',
+];

@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'edit_title' => 'Edit video',
+    'no_sound' => 'No sound',
+    'delete_video' => 'Delete video',
+    'none_found' => 'No videos found',
+    'none_found_hint' => 'Try changing your search or filters.',
+    'upload_title' => 'Upload a new reel',
+    'drop_here' => 'Drag your video here',
+    'upload_photos' => 'Upload your photos',
+    'meta_section' => 'Title, description and settings',
+    'upload_process' => 'Upload & process',
+    'report_video' => 'Report video',
+    'share_title' => 'Share',
+    'share_hint' => 'Send the reel to your friends and followers',
+    'share_or' => 'Or share on',
+    'desc_ph' => 'Description',
+    'search_ph' => 'Search videos...',
+    'monetize_check' => 'Monetize this video if your creator account is approved',
+    'audio_mix_note' => 'By default the added sound replaces the video audio. Raise the first slider to hear both.',
+    'audio_mix_label' => 'Mix audio with the selected sound',
+    'dont_close' => "Don't close this page",
+    'processing_title' => 'Processing video',
+    'processing_status' => 'Transcoding and optimizing quality...',
+    'reply_btn' => 'Reply',
+    'reply_user_ph' => 'Reply to @:user...',
+];
